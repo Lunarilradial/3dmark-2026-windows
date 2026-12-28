@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-2.32.8919-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -17,15 +19,16 @@ Time Spy and Time Spy Extreme measure DX12 performance, Port Royal does real-tim
 
 ## Screenshots
 
-![3DMark home screen with the Recommended benchmarks list, CPU Profile and Storage Benchmark tiles](screenshots/3dmark_2026_home.jpg)
+![3DMark home screen with the Recommended benchmarks list, CPU Profile and Storage Benchmark tiles](screenshots/3dmark-2026-2.jpg)
 
-![3DMark graphics test render from the Steel Nomad scene](screenshots/3dmark_2026_benchmark_scene.jpg)
+![3DMark graphics test render from the Steel Nomad scene](screenshots/3dmark-2026-1.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Time Spy and Time Spy Extreme:** DirectX 12 benchmarks at 1440p and 4K that test the GPU and CPU separately and combine the scores into an overall result.
 - **Steel Nomad and Steel Nomad Light:** A modern non-ray-traced test for any GPU vendor, with a lighter variant for laptops, handhelds and phones.
@@ -37,7 +40,14 @@ Time Spy and Time Spy Extreme measure DX12 performance, Port Royal does real-tim
 - **Feature tests:** Small built-in tests for VRS, mesh shaders, DLSS, FSR, XeSS, DirectStorage, PCIe and sampler feedback, each with a frame-rate chart.
 - **Result charts and comparison:** Every run stores a result file with hardware details and an online comparison, and the paid editions add custom settings and offline modes.
 
-## How it works
+## What's new in 2.32.8919
+
+- **Time Spy and Time Spy Extreme**
+- **Steel Nomad and Steel Nomad Light**
+- **Port Royal**
+- **Speed Way**
+
+## How to install
 
 1. Press the download button on this page and save the 3DMark installer from the landing page, then run setup on Windows 10 or 11.
 2. Follow the wizard to pick the install folder and the benchmarks to download. The installer can fetch test content on demand to keep the download small.
@@ -116,6 +126,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: 3dmark 2026 · 3dmark 2026 free download · 3dmark 2026 full version · 3dmark 2026 offline installer · 3dmark 2026 windows 11 · 3dmark 2026 windows 10 · 3dmark 2026 setup · 3dmark 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
