@@ -29,7 +29,6 @@ Time Spy and Time Spy Extreme measure DX12 performance, Port Royal does real-tim
 
 ## Features
 
-
 - **Time Spy and Time Spy Extreme:** DirectX 12 benchmarks at 1440p and 4K that test the GPU and CPU separately and combine the scores into an overall result.
 - **Steel Nomad and Steel Nomad Light:** A modern non-ray-traced test for any GPU vendor, with a lighter variant for laptops, handhelds and phones.
 - **Port Royal:** Real-time ray tracing benchmark for DX12 Ultimate graphics with a separate score and feature tests.
@@ -126,9 +125,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: 3dmark 2026 · 3dmark 2026 free download · 3dmark 2026 full version · 3dmark 2026 offline installer · 3dmark 2026 windows 11 · 3dmark 2026 windows 10 · 3dmark 2026 setup · 3dmark 2026 x64*
 
 ## Credits
 
