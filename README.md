@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 3DMark 2026 is the current Windows release of UL Solutions' benchmark suite, version 2.32.8919, published on 13 October 2026. The installer bundles the app and its SystemInfo component, which reads the hardware and driver details that go into every result. The home screen opens on a Recommended list chosen for the machine it is running on: Time Spy on a DX12 desktop, Steel Nomad on a newer GPU, Steel Nomad Light on laptops, and Wild Life or Solar Bay on phones and always-connected devices.
@@ -24,7 +24,7 @@ Time Spy and Time Spy Extreme measure DX12 performance, Port Royal does real-tim
 ![3DMark graphics test render from the Steel Nomad scene](screenshots/3dmark-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -123,7 +123,7 @@ Yes. Run a suite, then the stress tests for a loop, and watch the frame-rate gra
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_3dmark-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
